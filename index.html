@@ -344,7 +344,7 @@ function phImg(el) { const d = document.createElement('div'); d.className = 'ph'
 const zoom = (id, alt = '', w = 900) =>
   `<button type="button" data-zoom="${id}" data-cap="${esc(alt)}" aria-label="הגדלת תמונה${alt ? ': ' + esc(alt) : ''}">${img(id, w, alt)}</button>`;
 const vid = (v, title) => `<figure class="vid">
-  ${window.PREVIEW ? `<a class="vbox" href="https://youtu.be/${v.id}" target="_blank" rel="noopener" aria-label="צפייה ביוטיוב: ${esc(title || v.label || 'וידאו')}"><span class="play">${ICON.play}</span><span class="vnote">צפייה ביוטיוב</span></a>` : `<button type="button" data-yt="${v.id}" style="background-image:url(https://i.ytimg.com/vi/${v.id}/hqdefault.jpg)" aria-label="ניגון: ${esc(title || v.label || 'וידאו')}"><span class="play">${ICON.play}</span></button>`}
+  ${window.PREVIEW ? `<a class="vbox" href="https://youtu.be/${v.id}" target="_blank" rel="noopener"${v.poster ? ` style="background:center/cover url(${v.poster})"` : ''} aria-label="צפייה ביוטיוב: ${esc(title || v.label || 'וידאו')}"><span class="play">${ICON.play}</span><span class="vnote">צפייה ביוטיוב</span></a>` : `<button type="button" data-yt="${v.id}" style="background-image:url(${v.poster || `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`})" aria-label="ניגון: ${esc(title || v.label || 'וידאו')}"><span class="play">${ICON.play}</span></button>`}
   ${title || v.label ? `<figcaption>${title ? `<b>${esc(title)}</b>` : ''}${v.label && v.label !== title ? esc(v.label) : ''}</figcaption>` : ''}
 </figure>`;
 const more = (to, txt) => `<a class="more" href="${to}">${esc(txt)} ${ICON.arrow}</a>`;
