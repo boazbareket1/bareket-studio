@@ -193,7 +193,7 @@ const STAGE = {
     { id: '8eGeUNNj9MI', title: 'ארץ בושת — השיר ״לאה״', place: 'תיאטרון נוצר בבארבי', poster: 'img/poster-eretz1.webp' },
     { id: '5jh9IXLYTus', title: 'הצגות נוספות בתיאטרון נוצר', place: '״דרקונים וזונות״ (הצגת השנה, פסטיבל עכו 2018), ״אצל עליזה בחצר״, ״מעלית שירות״' },
     { id: 'L01cXSrKdo8', title: 'הר', place: 'תיאטרון נוצר', poster: 'img/poster-har.webp' },
-    { id: '8BZ9biZ0hWE', title: '״הר״ ועוד טעימות', place: 'תיאטרון נוצר' },
+    { id: '8BZ9biZ0hWE', title: '״הר״ ועוד טעימות', place: 'תיאטרון נוצר', poster: 'img/poster-har2.webp' },
     { id: 'qFl3uJJ4J68', title: 'ירמה — מאת לורקה', place: 'תיאטרון נוצר באלהמברה · בימוי: דלית מילשטיין' },
     { id: 'KAXtWtZi7fY', title: 'ירמה', place: 'תיאטרון נוצר' },
     { id: 'SkLyi9eA12c', title: 'בובע מייסעס', place: 'תיאטרון נוצר' },
