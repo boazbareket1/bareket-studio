@@ -470,7 +470,7 @@ function renderStage() {
   </section>
   <section>
     <h2>מתוך ההצגות</h2>
-    <div class="vgrid">${STAGE.shows.map(s => vid({ id: s.id, label: s.place }, s.title)).join('')}</div>
+    <div class="vgrid">${STAGE.shows.map(s => vid({ id: s.id, label: s.place, poster: s.poster }, s.title)).join('')}</div>
   </section>
   <section>
     <h2>${esc(STAGE.live.title)}</h2>

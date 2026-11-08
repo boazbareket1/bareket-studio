@@ -189,7 +189,7 @@ const STAGE = {
   intro: 'יצירות מוזיקליות מתוך הצגות — טעימות מפרויקטים שכתבתי להם פסקול מקורי.',
   shows: [
     { id: 'BI4i-6rCSHA', title: 'ערבה', place: 'תיאטרון נוצר' },
-    { id: 'ajAw3esjY_A', title: 'השקרן — פתיחה', place: 'תיאטרון חיפה' },
+    { id: 'ajAw3esjY_A', title: 'השקרן — פתיחה', place: 'תיאטרון חיפה', poster: 'img/poster-hashakran.webp' },
     { id: '8eGeUNNj9MI', title: 'ארץ בושת — השיר ״לאה״', place: 'תיאטרון נוצר בבארבי' },
     { id: '5jh9IXLYTus', title: 'הצגות נוספות בתיאטרון נוצר', place: '״דרקונים וזונות״ (הצגת השנה, פסטיבל עכו 2018), ״אצל עליזה בחצר״, ״מעלית שירות״' },
     { id: 'L01cXSrKdo8', title: 'הר', place: 'תיאטרון נוצר' },
