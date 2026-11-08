@@ -160,7 +160,7 @@ const SONGS = [
     title: 'העניין שבזמן',
     about: [],
     videos: [
-      { id: '6gX9v_jaTFs', label: 'סקיצה מהקלטות אולפן' },
+      { id: '6gX9v_jaTFs', label: 'סקיצה מהקלטות אולפן', poster: 'img/poster-inyan.webp' },
       { id: 'FLuw_2Z1h7o', label: 'צילום הופעה', poster: 'img/poster-hainyan.webp' },
     ],
   },
