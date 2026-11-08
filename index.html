@@ -488,7 +488,7 @@ function renderSongs() {
     <div>${zoom(SONGS_INTRO.image, 'צילום מהשדות', 1100)}</div>
   </div>
   ${SONGS.map(songHtml).join('')}
-  <section><p class="muted">לעוד הקלטות: <a href="https://www.youtube.com/user/boazbareket" target="_blank" rel="noopener">בערוץ היוטיוב</a></p></section>`;
+  <section><p class="muted"><a class="btn ghost" href="https://www.youtube.com/@boazbareket" target="_blank" rel="noopener">${ICON.yt} עוד שירים בערוץ היוטיוב</a></p></section>`;
 }
 
 function renderStage() {
@@ -517,7 +517,8 @@ function renderStage() {
     <h2>${esc(b.title)}</h2>
     <p class="prose">${esc(b.text)}</p>
     <div class="vgrid">${b.videos.map(v => vid(v)).join('')}</div>
-  </section>`;
+  </section>
+  <section><p><a class="btn ghost" href="https://www.youtube.com/@boazbareket" target="_blank" rel="noopener">${ICON.yt} עוד שירים והצגות בערוץ היוטיוב</a></p></section>`;
 }
 
 function renderMedia() {

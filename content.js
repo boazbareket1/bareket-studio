@@ -15,7 +15,7 @@ const SITE = {
   whatsapp: '972502003458',
   studio: 'הסטודיו בפרדס חנה',
   social: [
-    { name: 'יוטיוב', url: 'https://www.youtube.com/user/boazbareket', icon: 'yt' },
+    { name: 'יוטיוב', url: 'https://www.youtube.com/@boazbareket', icon: 'yt' },
     { name: 'פייסבוק', url: 'https://www.facebook.com/boaz.bareket', icon: 'fb' },
     { name: 'אינסטגרם', url: 'https://www.instagram.com/bareketboaz/', icon: 'ig' },
     { name: 'לינקדאין', url: 'https://il.linkedin.com/in/boaz-bareket-3b690214', icon: 'in' },
