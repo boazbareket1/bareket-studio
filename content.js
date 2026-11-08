@@ -190,7 +190,7 @@ const STAGE = {
   shows: [
     { id: 'BI4i-6rCSHA', title: 'ערבה', place: 'תיאטרון נוצר' },
     { id: 'ajAw3esjY_A', title: 'השקרן — פתיחה', place: 'תיאטרון חיפה', poster: 'img/poster-hashakran.webp' },
-    { id: '8eGeUNNj9MI', title: 'ארץ בושת — השיר ״לאה״', place: 'תיאטרון נוצר בבארבי' },
+    { id: '8eGeUNNj9MI', title: 'ארץ בושת — השיר ״לאה״', place: 'תיאטרון נוצר בבארבי', poster: 'img/poster-eretz1.webp' },
     { id: '5jh9IXLYTus', title: 'הצגות נוספות בתיאטרון נוצר', place: '״דרקונים וזונות״ (הצגת השנה, פסטיבל עכו 2018), ״אצל עליזה בחצר״, ״מעלית שירות״' },
     { id: 'L01cXSrKdo8', title: 'הר', place: 'תיאטרון נוצר' },
     { id: '8BZ9biZ0hWE', title: '״הר״ ועוד טעימות', place: 'תיאטרון נוצר' },
