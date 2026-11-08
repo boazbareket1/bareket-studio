@@ -506,6 +506,10 @@ function renderStage() {
     <div class="vgrid" style="margin-top:36px">${a.videos.map(v => vid(v)).join('')}</div>
   </section>
   <section>
+    <h2>הפקות עכשוויות</h2>
+    <ul class="programme">${STAGE.more.map(m => `<li><a href="${m.url}" target="_blank" rel="noopener"><b>${esc(m.title)}</b><span><strong style="font-weight:600;color:var(--ink)">${esc(m.place)}</strong> · ${esc(m.credits)}<br>${esc(m.text)} <span style="color:var(--green);font-weight:600;white-space:nowrap">לדף ההצגה ←</span></span></a></li>`).join('')}</ul>
+  </section>
+  <section>
     <h2>מתוך ההצגות</h2>
     <div class="vgrid">${STAGE.shows.map(s => vid({ id: s.id, label: s.place, poster: s.poster }, s.title)).join('')}</div>
   </section>
