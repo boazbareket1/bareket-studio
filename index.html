@@ -488,7 +488,7 @@ function renderSongs() {
     <div>${zoom(SONGS_INTRO.image, 'צילום מהשדות', 1100)}</div>
   </div>
   ${SONGS.map(songHtml).join('')}
-  <section><p class="muted">להאזנה לעוד הקלטות: <a href="https://soundcloud.com/boaz-bareket" target="_blank" rel="noopener">בסאונדקלאוד</a> · <a href="https://www.youtube.com/user/boazbareket" target="_blank" rel="noopener">ביוטיוב</a></p></section>`;
+  <section><p class="muted">לעוד הקלטות: <a href="https://www.youtube.com/user/boazbareket" target="_blank" rel="noopener">בערוץ היוטיוב</a></p></section>`;
 }
 
 function renderStage() {
@@ -525,8 +525,7 @@ function renderMedia() {
   return `
   <h1 class="page-title">פסקול ומדיה</h1>
   <div class="split">
-    <div><h2 class="h2" style="font-size:clamp(24px,3vw,32px)">${esc(g.title)}</h2>${g.text.map(p => `<p class="lead" style="font-size:20px">${esc(p)}</p>`).join('')}
-      <p class="muted">להאזנה לדוגמאות: <a href="https://soundcloud.com/boaz-bareket" target="_blank" rel="noopener">סאונדקלאוד</a></p></div>
+    <div><h2 class="h2" style="font-size:clamp(24px,3vw,32px)">${esc(g.title)}</h2>${g.text.map(p => `<p class="lead" style="font-size:20px">${esc(p)}</p>`).join('')}</div>
     <div style="max-width:360px">${zoom(g.image, 'מוזיקה למשחקים', 700)}</div>
   </div>
   <section>
