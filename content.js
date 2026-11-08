@@ -467,8 +467,9 @@ const TEACH_PHYSICAL = {
     { src: 'img/beatit-board.webp', cap: 'קלפי Beat it על לוח השעם, ליד המקלדת' },
     { src: 'img/beatit-circle.webp', cap: 'מעגל קצב סביב השולחן — כל אחד מוסיף קלף ומתופף' },
     { src: 'img/beatit-drums.webp', cap: 'קוראים את התיבה ומנגנים על הבונגוס' },
-    { src: 'img/beatit-cards.webp', cap: 'חפיסת קלפי הפעמה' },
     { src: 'img/beatit-boaz-drum.webp', cap: 'בעז מוביל את מעגל הקצב על התוף' },
+    { src: 'img/beatit-boaz-drum2.webp', cap: 'מראה את התבנית בידיים לפני שמתופפים' },
+    { src: 'img/beatit-cards.webp', cap: 'חפיסת קלפי הפעמה' },
   ],
   more: '#post-beat-it',
 };
