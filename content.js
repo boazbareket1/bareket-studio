@@ -3,8 +3,9 @@
 
 const WIX = (id, w = 1200) =>
   `https://static.wixstatic.com/media/${id}/v1/fit/w_${w},h_${w},q_85/${id.replace(/~.*?(\.\w+)$/, '$1')}`;
-/* כשהתמונות יועברו לריפו (תיקיית img/) הפונקציה תחזיר נתיב מקומי */
-const IMG = (id, w) => (window.LOCAL_IMAGES ? `img/${id.replace(/[~]/g, '_')}` : WIX(id, w));
+/* תמונות שכבר הועברו לריפו (תיקיית img/). השאר עדיין נטענות מ-Wix עד שיועברו. */
+const LOCAL_IMGS = new Set(["a6b0ce_0a6030131d5c48168d5bfbff0481cf87", "a6b0ce_0bb54e1f3d454a66978f20451c182c4e", "a6b0ce_120a0522e3f7426898b75e07369cf540", "a6b0ce_1635ce9b5f1446eab00784a64fadb219", "a6b0ce_1ac0cf65db5f451386083d09337589ec", "a6b0ce_2ec39e616be84f86af4163d74630f6dd", "a6b0ce_65a8bc7624114bfeba488fc3053280af", "a6b0ce_67593dd9bac94c3ab7d0404ae38895e3", "a6b0ce_6ccfb44abf794f3bbf68e552eafe735a", "a6b0ce_6d26621fd7914f71a6ef67b58282581e", "a6b0ce_96d56d4e6cbe4382b541389281fb3ef2", "a6b0ce_9d300e5b25594ed29c2ab01282770a4e", "a6b0ce_a19b8f3a26dd4eee86a92fd85db02cfc", "a6b0ce_a5335d73f89b470b87e96be3e13e0130", "a6b0ce_b28365e7d90440858fc9c92f5c2a083c", "a6b0ce_c7e62ebcbe514510abcc28e5dc397cee", "a6b0ce_cb4decf6e9864609bcc68a5549732032", "a6b0ce_d5cc6ed696cb447ea658584e4d529192", "a6b0ce_d81db563c5e3405da3e04e78217ec20b", "a6b0ce_dbcc984671f94d4fa8c1605be702576d", "a6b0ce_e1d88d7fef764751ba15d6e5cd7b99e8", "a6b0ce_e7f31bcb4269470896c38337222efd5b", "a6b0ce_edf68b2680774f6cbc12af4d89376d7b", "a6b0ce_ef83a609b7884ee3a248193536ac5f63", "a6b0ce_f5631e5fadf449a0b66f8c72d5d0ca7e", "a6b0ce_f73a1d1d59e344498831b55c8da2ef1e", "a6b0ce_ff7cc1cfe4b24ea79cb1e19a5dbd4a9f"]);
+const IMG = (id, w) => { const k = id.split('~')[0]; return LOCAL_IMGS.has(k) ? `img/${k}.webp` : WIX(id, w); };
 
 const SITE = {
   name: 'בעז ברקת',
