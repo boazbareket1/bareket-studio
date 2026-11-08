@@ -99,7 +99,7 @@ section>h2::after,.h2::after{content:"";flex:1;height:2px;border-radius:2px;back
 
 /* home */
 .hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
-.hero figure{margin:0;position:relative}
+.hero figure{margin:16px;position:relative;isolation:isolate}
 .hero figure img{width:100%;aspect-ratio:3/2;object-fit:cover;filter:saturate(.85) contrast(1.03)}
 .hero figure::before{content:"";position:absolute;inset:14px -14px -14px 14px;border:1px solid var(--cypress);z-index:-1}
 .paths{display:grid;grid-template-columns:repeat(3,1fr);margin-top:clamp(40px,6vw,72px);gap:16px}
@@ -312,7 +312,7 @@ footer{margin-top:60px;padding-bottom:40px}
   .paths{grid-template-columns:1fr}
   .paths article+article{border-right:0;border-top:1px solid var(--line);padding-right:0}
   .paths article{padding-inline:0}
-  .hero figure{order:-1;margin-left:14px}
+  .hero figure{order:-1;margin:22px 16px 26px}
 }
 @media (max-width:560px){
   body{font-size:16.5px}
