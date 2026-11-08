@@ -274,6 +274,10 @@ dialog.lb .x svg{width:18px;height:18px}
 .plays li a.hasp .pdesc{grid-column:2;grid-row:2}
 .plays .pposter{grid-column:1}
 @media (max-width:560px){.plays li a.hasp{grid-template-columns:84px 1fr!important;column-gap:14px}.plays .pposter{width:84px}}
+.wphoto{margin:24px 0 8px}.wphoto button{all:unset;cursor:zoom-in;display:block}
+.wphoto img{width:100%;aspect-ratio:21/9;object-fit:cover;border-radius:3px}
+.wphoto figcaption{font-size:14px;color:var(--ink-3);padding-top:6px}
+@media (max-width:560px){.wphoto img{aspect-ratio:4/3}}
 /* colour voices */
 .programme li:nth-child(4n+1) b{color:var(--green)} .programme li:nth-child(4n+2) b{color:var(--lilac)}
 .programme li:nth-child(4n+3) b{color:var(--sky)} .programme li:nth-child(4n+4) b{color:var(--burgundy)}
@@ -588,6 +592,7 @@ function renderWorkshops(slug) {
   return `
   <h1 class="page-title">סדנאות וכלים</h1>
   <p class="lead">הסטודיו למוזיקה, מפגשי יצירה, שיעורי AI וכלים דיגיטליים שאני מפתח.</p>
+  <figure class="wphoto"><button type="button" data-src="${WORKSHOPS_PHOTO.src}" data-cap="${esc(WORKSHOPS_PHOTO.cap)}" aria-label="הגדלת תמונה"><img src="${WORKSHOPS_PHOTO.src}" alt="${esc(WORKSHOPS_PHOTO.cap)}"></button><figcaption>${esc(WORKSHOPS_PHOTO.cap)}</figcaption></figure>
   <ul class="posts" style="margin-top:28px">${POSTS.map(p => `<li><a href="#post-${p.slug}">
     ${img(p.cover, 400, '')}
     <div><time datetime="${p.date}">${fmtDate(p.date)}</time><h3>${esc(p.title)}</h3><p>${esc(p.summary)}</p></div></a></li>`).join('')}</ul>`;
