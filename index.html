@@ -552,7 +552,8 @@ function renderWorkshops(slug) {
     if (!p) return renderWorkshops();
     const part = b => {
       if (typeof b === 'string') return `<p>${esc(b)}</p>`;
-      if (b.img) return `<figure style="margin:0">${zoom(b.img, b.cap || p.title, 1300)}${b.cap ? `<figcaption class="muted" style="font-size:14px;padding-top:6px">${esc(b.cap)}</figcaption>` : ''}</figure>`;
+      if (b.cap && !b.img) return `<p class="muted" style="font-size:14px;margin-top:-6px">${esc(b.cap)}</p>`;
+      if (b.img) return `<figure style="margin:0${b.narrow ? ';max-width:340px' : ''}">${zoom(b.img, b.cap || p.title, 1300)}${b.cap ? `<figcaption class="muted" style="font-size:14px;padding-top:6px">${esc(b.cap)}</figcaption>` : ''}</figure>`;
       if (b.h) return `<h3>${esc(b.h)}</h3>`;
       if (b.dl) return `<dl>${b.dl.map(([t, d]) => `<dt>${esc(t)}</dt><dd>${esc(d)}</dd>`).join('')}</dl>`;
       if (b.ul) return `<ul>${b.ul.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`;
