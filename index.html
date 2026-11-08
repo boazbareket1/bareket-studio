@@ -7,19 +7,19 @@
 <meta name="description" content="בעז ברקת — מלחין, כותב שירים, מפיק פסקול לתיאטרון ולמדיה, יוצר כלים דיגיטליים ומטפל LTT. סטודיו למוזיקה בפרדס חנה.">
 <meta property="og:title" content="סטודיו מוזיקה בעז · בעז ברקת">
 <meta property="og:description" content="שירים, מוזיקה לתיאטרון, פסקול, סדנאות וכלים דיגיטליים.">
-<meta name="theme-color" content="#faf4e4">
+<meta name="theme-color" content="#fffdf8">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700;900&family=Noto+Sans+Hebrew:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
   /* cream paper, plum ink, and four voices: green, lilac, sky, burgundy */
-  --paper:#faf4e4; --paper-2:#f1e8d2; --cream-deep:#efe3c6;
-  --ink:#33223c; --ink-2:#56445e; --ink-3:#6c5a72;
+  --paper:#fffdf8; --paper-2:#f6f2e8; --cream-deep:#f1ebdc;
+  --ink:#1f2b44; --ink-2:#47526b; --ink-3:#5d6880;
   --green:#3c7a55; --green-soft:#d9ead9;
   --lilac:#8f74c4; --lilac-soft:#e7def4;
   --sky:#3f8fb0; --sky-soft:#d4ebf4;
-  --burgundy:#7d1f3e; --burgundy-2:#9b2c50;
+  --burgundy:#8a2546; --burgundy-2:#9b2c50; --blue:#2a62b8; --blue-deep:#1e4f9a; --blue-soft:#e3edfb;
   --cypress:var(--green); --cypress-2:#4b9068; --signal:var(--burgundy);
   --line:#cdbfdd; --line-soft:#e3d9ec;
   --display:"Frank Ruhl Libre", "David Libre", serif;
@@ -47,7 +47,7 @@ bdi,.ltr{direction:ltr;unicode-bidi:isolate}
 .masthead{padding-top:clamp(22px,4vw,44px)}
 .masthead .top{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .brand{display:block;color:var(--ink);text-decoration:none}
-.brand b{display:block;font:900 clamp(40px,7.4vw,84px)/.95 var(--display);letter-spacing:-.01em;color:var(--burgundy)}
+.brand b{display:block;font:900 clamp(40px,7.4vw,84px)/.95 var(--display);letter-spacing:-.01em;color:var(--blue)}
 .brand small{display:block;font:600 clamp(15px,1.7vw,19px)/1 var(--text);color:var(--cypress);margin-bottom:8px}
 .brand span{display:block;margin-top:10px;font:500 clamp(14px,1.6vw,17px)/1.4 var(--text);color:var(--ink-2)}
 .quick{display:flex;gap:10px;align-items:center;font-size:15px}
@@ -86,11 +86,11 @@ bdi,.ltr{direction:ltr;unicode-bidi:isolate}
 
 /* ===== page ===== */
 main{padding:clamp(36px,5vw,60px) 0 40px;min-height:60vh}
-.page-title{font:900 clamp(34px,5.4vw,60px)/1.05 var(--display);margin-bottom:.35em;color:var(--burgundy)}
+.page-title{font:900 clamp(34px,5.4vw,60px)/1.05 var(--display);margin-bottom:.35em;color:var(--blue)}
 .lead{font:400 clamp(19px,2.2vw,23px)/1.6 var(--display);color:var(--ink);max-width:40em}
 .muted{color:var(--ink-3)}
 section{margin-top:clamp(52px,8vw,96px)}
-section>h2,.h2{font-size:clamp(26px,3.4vw,38px);margin-bottom:.6em;display:flex;align-items:baseline;gap:14px}
+section>h2,.h2{color:var(--blue-deep);font-size:clamp(26px,3.4vw,38px);margin-bottom:.6em;display:flex;align-items:baseline;gap:14px}
 section>h2::after,.h2::after{content:"";flex:1;height:2px;border-radius:2px;background:linear-gradient(to left,var(--green),var(--lilac) 40%,var(--sky) 75%,transparent);opacity:.7;transform:translateY(-.25em)}
 .prose{max-width:40em}
 .prose p{margin-bottom:1.05em}
@@ -105,7 +105,7 @@ section>h2::after,.h2::after{content:"";flex:1;height:2px;border-radius:2px;back
 .paths{display:grid;grid-template-columns:repeat(3,1fr);margin-top:clamp(40px,6vw,72px);gap:16px}
 .paths article{border-top:4px solid var(--pc);background:color-mix(in srgb,var(--pc) 9%,var(--paper));padding:20px 20px 14px!important;border-right:0!important}
 .paths article:nth-child(1){--pc:var(--green)} .paths article:nth-child(2){--pc:var(--lilac)} .paths article:nth-child(3){--pc:var(--sky)}
-.paths h3{color:var(--burgundy)}
+.paths h3{color:var(--blue-deep)}
 .paths article{padding:22px 0 8px;padding-inline:0 22px}
 .paths article+article{border-right:1px solid var(--line);padding-right:22px}
 .paths h3{font-size:24px;margin-bottom:8px}
@@ -190,7 +190,7 @@ blockquote.review cite{display:block;margin-top:14px;font:500 15px var(--text);f
 .post dd{margin:4px 0 0;color:var(--ink-2)}
 .post ul{padding-right:1.1em}
 .post .imgs{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:12px 20px;background:var(--burgundy);color:#fff;
+.btn{display:inline-flex;align-items:center;gap:10px;padding:12px 20px;background:var(--blue);color:#fff;
   text-decoration:none;font:600 16px var(--text);border-radius:2px;transition:background .2s}
 .btn:hover{background:var(--green);color:#fff}
 .btn.ghost{background:transparent;color:var(--green);box-shadow:inset 0 0 0 1.5px var(--green)}
@@ -269,14 +269,14 @@ dialog.lb .x svg{width:18px;height:18px}
 .programme li:nth-child(4n+1) b{color:var(--green)} .programme li:nth-child(4n+2) b{color:var(--lilac)}
 .programme li:nth-child(4n+3) b{color:var(--sky)} .programme li:nth-child(4n+4) b{color:var(--burgundy)}
 .programme li a:hover b{color:var(--burgundy)!important}
-.song h2{color:var(--burgundy)}
+.song h2{color:var(--blue)}
 .song:nth-of-type(3n+1){--sc:var(--green)} .song:nth-of-type(3n+2){--sc:var(--lilac)} .song:nth-of-type(3n+3){--sc:var(--sky)}
 .song{border-top:3px solid var(--sc,var(--line))}
 .tracklist button{color:var(--green)}
 blockquote.review::before{color:var(--lilac);opacity:.6}
 .press .kind{color:var(--sky)}
-.posts h3{color:var(--burgundy)}
-.tools .tname b{color:var(--burgundy)}
+.posts h3{color:var(--blue-deep)}
+.tools .tname b{color:var(--blue-deep)}
 .tools .st{background:var(--green-soft);color:var(--green);padding:2px 10px;border-radius:20px}
 .tools .st-dev{background:var(--lilac-soft);color:#5e4593}
 .topics li{border-bottom-color:var(--lilac)}
