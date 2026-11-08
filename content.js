@@ -213,7 +213,7 @@ const STAGE = {
     ],
     videos: [
       { id: 'te4f_fFagUk', label: 'ערבה', poster: 'img/poster-arava1.webp' },
-      { id: 'D-11xWhYXig', label: 'ערבה' },
+      { id: 'D-11xWhYXig', label: 'ערבה', poster: 'img/poster-arava2.webp' },
     ],
   },
   live: { id: 'U-zkel6Wg5E', title: 'פסקול חי — הדגמה', text: 'פסקול חי להצגה ״האורסטיאה״ בתיאטרון נוצר.' },
