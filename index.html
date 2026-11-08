@@ -529,6 +529,11 @@ function renderMedia() {
     <div style="max-width:360px">${zoom(g.image, 'מוזיקה למשחקים', 700)}</div>
   </div>
   <section>
+    <h2>${esc(MEDIA.archive.title)}</h2>
+    <p class="prose">${esc(MEDIA.archive.text)}</p>
+    <p><a class="btn" href="${MEDIA.archive.url}" target="_blank" rel="noopener">${ICON.yt} לרשימת ההשמעה ביוטיוב</a></p>
+  </section>
+  <section>
     <h2>${esc(d.title)}</h2>
     <p class="prose">${esc(d.text)}</p>
     <div class="vgrid">${d.videos.map(v => vid(v, v.label)).join('')}</div>
