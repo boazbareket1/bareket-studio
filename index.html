@@ -265,6 +265,15 @@ dialog.lb .x{position:fixed;top:14px;left:14px;width:44px;height:44px;border-rad
 dialog.lb .x svg{width:18px;height:18px}
 
 
+/* current plays */
+.plays li a{grid-template-columns:1fr!important}
+.plays li a.hasp{grid-template-columns:110px 1fr!important;column-gap:20px}
+.plays .pposter{width:110px;aspect-ratio:1;object-fit:cover;grid-row:1/3;border-radius:3px}
+.plays li a.hasp{align-items:start;align-content:start}
+.plays li a.hasp b{grid-column:2;grid-row:1}
+.plays li a.hasp .pdesc{grid-column:2;grid-row:2}
+.plays .pposter{grid-column:1}
+@media (max-width:560px){.plays li a.hasp{grid-template-columns:84px 1fr!important;column-gap:14px}.plays .pposter{width:84px}}
 /* colour voices */
 .programme li:nth-child(4n+1) b{color:var(--green)} .programme li:nth-child(4n+2) b{color:var(--lilac)}
 .programme li:nth-child(4n+3) b{color:var(--sky)} .programme li:nth-child(4n+4) b{color:var(--burgundy)}
@@ -507,7 +516,7 @@ function renderStage() {
   </section>
   <section>
     <h2>הפקות עכשוויות</h2>
-    <ul class="programme">${STAGE.more.map(m => `<li><a href="${m.url}" target="_blank" rel="noopener"><b>${esc(m.title)}</b><span><strong style="font-weight:600;color:var(--ink)">${esc(m.place)}</strong> · ${esc(m.credits)}<br>${esc(m.text)} <span style="color:var(--green);font-weight:600;white-space:nowrap">לדף ההצגה ←</span></span></a></li>`).join('')}</ul>
+    <ul class="programme plays">${STAGE.more.map(m => `<li><a href="${m.url}" target="_blank" rel="noopener" class="${m.poster ? 'hasp' : ''}">${m.poster ? `<img src="${m.poster}" alt="${esc(m.title)}" class="pposter">` : ''}<b>${esc(m.title)}</b><span class="pdesc"><strong style="font-weight:600;color:var(--ink)">${esc(m.place)}</strong> · ${esc(m.credits)}<br>${esc(m.text)} <span style="color:var(--green);font-weight:600;white-space:nowrap">לפרטים וכרטיסים ←</span></span></a></li>`).join('')}</ul>
   </section>
   <section>
     <h2>מתוך ההצגות</h2>
