@@ -212,7 +212,7 @@ const STAGE = {
       'a6b0ce_96727a635b274f6b864427016df23f74~mv2.jpg',
     ],
     videos: [
-      { id: 'te4f_fFagUk', label: 'ערבה' },
+      { id: 'te4f_fFagUk', label: 'ערבה', poster: 'img/poster-arava1.webp' },
       { id: 'D-11xWhYXig', label: 'ערבה' },
     ],
   },
