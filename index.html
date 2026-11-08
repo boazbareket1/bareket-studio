@@ -516,7 +516,7 @@ function renderStage() {
   </section>
   <section>
     <h2>הפקות אחרונות</h2>
-    <ul class="programme plays">${STAGE.more.map(m => `<li><a href="${m.url}" target="_blank" rel="noopener" class="${m.poster ? 'hasp' : ''}">${m.poster ? `<img src="${m.poster}" alt="${esc(m.title)}" class="pposter">` : ''}<b>${esc(m.title)}</b><span class="pdesc"><strong style="font-weight:600;color:var(--ink)">${esc(m.place)}</strong> · ${esc(m.credits)}<br>${esc(m.text)} <span style="color:var(--green);font-weight:600;white-space:nowrap">לפרטים וכרטיסים ←</span></span></a></li>`).join('')}</ul>
+    <ul class="programme plays">${STAGE.more.map(m => `<li><a href="${m.url}" target="_blank" rel="noopener" class="${m.poster ? 'hasp' : ''}">${m.poster ? `<img src="${m.poster}" alt="${esc(m.title)}" class="pposter">` : ''}<b>${esc(m.title)}</b><span class="pdesc"><strong style="font-weight:600;color:var(--ink)">${esc(m.place)}</strong> · ${esc(m.credits)}<br>${esc(m.text)} <span style="color:var(--green);font-weight:600;white-space:nowrap">לפרטים ←</span></span></a></li>`).join('')}</ul>
   </section>
   <section>
     <h2>מתוך ההצגות</h2>
