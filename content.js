@@ -292,7 +292,7 @@ const POSTS = [
   },
   {
     slug: 'villages', title: 'כפרים וירטואליים', date: '2025-06-15',
-    cover: 'a6b0ce_0a6030131d5c48168d5bfbff0481cf87~mv2.png',
+    cover: 'local:img/village-scene.webp',
     summary: 'מרחבים חיים ונושמים שבהם אפשר ללמוד, להיפגש ולהתפתח — מכל מקום בעולם.',
     body: [
       { img: 'a6b0ce_d90e99022ced4f639d4ff8846fccc166~mv2.png' },
