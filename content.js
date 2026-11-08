@@ -429,6 +429,7 @@ const GALLERY_FIELDS = [
 
 /* ---------- צור קשר ---------- */
 const CONTACT = {
+  photo: { src: 'img/boaz-drum-welcome.webp', cap: 'מחכה לכם בסטודיו' },
   lead: 'אשמח לתאם שיחת ייעוץ:',
   topics: [
     'מפגשים בסטודיו ליצירה ולמוזיקה',

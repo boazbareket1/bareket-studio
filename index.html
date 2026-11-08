@@ -240,6 +240,9 @@ blockquote.review cite{display:block;margin-top:14px;font:500 15px var(--text);f
 .social a:hover{border-color:var(--signal);color:var(--signal)}
 .social svg{width:17px;height:17px}
 
+.cphoto{margin:0 0 28px;max-width:340px}
+.cphoto img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.cphoto figcaption{font:400 17px var(--display);color:var(--ink-2);padding-top:8px}
 /* lightbox */
 dialog.lb{border:0;padding:0;background:transparent;max-width:min(96vw,1400px);max-height:94vh}
 dialog.lb::backdrop{background:rgba(22,32,42,.9)}
@@ -588,6 +591,7 @@ function renderContact() {
   <h1 class="page-title">צור קשר</h1>
   <div class="contact-grid">
     <div>
+      <figure class="cphoto"><img src="${CONTACT.photo.src}" alt="${esc(CONTACT.photo.cap)}"><figcaption>${esc(CONTACT.photo.cap)}</figcaption></figure>
       <p class="lead">${esc(CONTACT.lead)}</p>
       <ul class="topics">${CONTACT.topics.map(t => `<li>${esc(t)}</li>`).join('')}</ul>
     </div>
