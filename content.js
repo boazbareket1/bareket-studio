@@ -172,14 +172,14 @@ const SONGS = [
   {
     title: 'מקום למחר',
     about: ['השיר מזמין להתנקות מדפוסי חשיבה, לחיות את הרגע ולא על פי הרגלים ישנים. לפנות מקום נקי וחדש, לגלות בהכול את הטוב, ולבנות מקום נהדר למחר — ולהיום.'],
-    videos: [{ id: '1adnj95XOgE', label: 'סקיצה מהקלטות הרכב באולפן' }],
+    videos: [{ id: '1adnj95XOgE', label: 'סקיצה מהקלטות הרכב באולפן', poster: 'img/poster-makom.webp' }],
   },
   {
     title: 'רק איתך', from: 'חבית חומר נפש',
     about: ['השיר מזמין לצאת לרגע מהשגרה, לפתוח צ׳אקרות, לתת גם לעצמנו. גם הוא נכתב בשדות הקרובים לביתי ולליבי, בנופים שמזכירים את נוף ילדותי.'],
     videos: [
-      { id: 'Gpm38skP2Fg', label: 'מתוך ״חבית חומר נפש״' },
-      { id: 'LJ0dByjjoko', label: 'בהופעה, לילה לבן' },
+      { id: 'Gpm38skP2Fg', label: 'מתוך ״חבית חומר נפש״', poster: 'img/poster-rak1.webp' },
+      { id: 'LJ0dByjjoko', label: 'בהופעה, לילה לבן', poster: 'img/poster-rak2.webp' },
     ],
   },
 ];
@@ -188,18 +188,18 @@ const SONGS = [
 const STAGE = {
   intro: 'יצירות מוזיקליות מתוך הצגות — טעימות מפרויקטים שכתבתי להם פסקול מקורי.',
   shows: [
-    { id: 'BI4i-6rCSHA', title: 'ערבה', place: 'תיאטרון נוצר' },
+    { id: 'BI4i-6rCSHA', title: 'ערבה', place: 'תיאטרון נוצר', poster: 'img/poster-v-BI4i.webp' },
     { id: 'ajAw3esjY_A', title: 'השקרן — פתיחה', place: 'תיאטרון חיפה', poster: 'img/poster-hashakran.webp' },
     { id: '8eGeUNNj9MI', title: 'ארץ בושת — השיר ״לאה״', place: 'תיאטרון נוצר בבארבי', poster: 'img/poster-eretz1.webp' },
-    { id: '5jh9IXLYTus', title: 'הצגות נוספות בתיאטרון נוצר', place: '״דרקונים וזונות״ (הצגת השנה, פסטיבל עכו 2018), ״אצל עליזה בחצר״, ״מעלית שירות״' },
+    { id: '5jh9IXLYTus', title: 'הצגות נוספות בתיאטרון נוצר', place: '״דרקונים וזונות״ (הצגת השנה, פסטיבל עכו 2018), ״אצל עליזה בחצר״, ״מעלית שירות״', poster: 'img/poster-v-5jh9.webp' },
     { id: 'L01cXSrKdo8', title: 'הר', place: 'תיאטרון נוצר', poster: 'img/poster-har.webp' },
     { id: '8BZ9biZ0hWE', title: '״הר״ ועוד טעימות', place: 'תיאטרון נוצר', poster: 'img/poster-har2.webp' },
     { id: 'qFl3uJJ4J68', title: 'ירמה — מאת לורקה', place: 'תיאטרון נוצר באלהמברה · בימוי: דלית מילשטיין' },
-    { id: 'KAXtWtZi7fY', title: 'ירמה', place: 'תיאטרון נוצר' },
-    { id: 'SkLyi9eA12c', title: 'בובע מייסעס', place: 'תיאטרון נוצר' },
-    { id: 'cy0zKEl-0aQ', title: 'בובע מייסעס', place: 'תיאטרון נוצר' },
+    { id: 'KAXtWtZi7fY', title: 'ירמה', place: 'תיאטרון נוצר', poster: 'img/poster-v-KAXt.webp' },
+    { id: 'SkLyi9eA12c', title: 'בובע מייסעס', place: 'תיאטרון נוצר', poster: 'img/poster-v-SkLy.webp' },
+    { id: 'cy0zKEl-0aQ', title: 'בובע מייסעס', place: 'תיאטרון נוצר', poster: 'img/poster-v-cy0z.webp' },
     { id: '4AE77y6Wmu4', title: 'ארץ בושת — השיר ״אברהם״', place: 'תיאטרון נוצר בבארבי', poster: 'img/poster-eretz2.webp' },
-    { id: 'WWFEeCON77k', title: 'ארץ בושת — השתחוויה', place: 'תיאטרון נוצר בבארבי' },
+    { id: 'WWFEeCON77k', title: 'ארץ בושת — השתחוויה', place: 'תיאטרון נוצר בבארבי', poster: 'img/poster-v-WWFE.webp' },
   ],
   arava: {
     title: 'ערבה',
@@ -216,14 +216,14 @@ const STAGE = {
       { id: 'D-11xWhYXig', label: 'ערבה', poster: 'img/poster-arava2.webp' },
     ],
   },
-  live: { id: 'U-zkel6Wg5E', title: 'פסקול חי — הדגמה', text: 'פסקול חי להצגה ״האורסטיאה״ בתיאטרון נוצר.' },
+  live: { id: 'U-zkel6Wg5E', title: 'פסקול חי — הדגמה', text: 'פסקול חי להצגה ״האורסטיאה״ בתיאטרון נוצר.', poster: 'img/poster-v-Uzke.webp' },
   band: {
     title: 'הרכב הבית של טקס פרס הפרינג׳',
     text: 'ניהול מוזיקלי של הרכב הבית בטקס פרס הפרינג׳ הישראלי.',
     videos: [
-      { id: '6T0_lohsaZw', label: 'שיר אלבמה — קורט וייל' },
-      { id: 'OTqarmfpvzk', label: 'זכרונות — בעז ברקת' },
-      { id: 'AxVkPvTlJxc', label: 'לוליין — בעז ברקת' },
+      { id: '6T0_lohsaZw', label: 'שיר אלבמה — קורט וייל', poster: 'img/poster-v-6T0.webp' },
+      { id: 'OTqarmfpvzk', label: 'זכרונות — בעז ברקת', poster: 'img/poster-v-OTqa.webp' },
+      { id: 'AxVkPvTlJxc', label: 'לוליין — בעז ברקת', poster: 'img/poster-v-AxVk.webp' },
     ],
   },
 };
@@ -248,10 +248,10 @@ const MEDIA = {
     title: 'דיבוב',
     text: 'פתיח הסדרה, וקטעים שבהם הדיבוב של כל הדמויות בסדרה מבוצע על ידי.',
     videos: [
-      { id: '2QqV9snSAuo', label: 'פתיח הסדרה' },
-      { id: 'gNvCI1CPQAs', label: 'גורילה' },
-      { id: 'eI9u1yzQkbc', label: 'פיל' },
-      { id: 'ON-7DZKLQVo', label: 'דב נמלים' },
+      { id: '2QqV9snSAuo', label: 'פתיח הסדרה', poster: 'img/poster-v-2QqV.webp' },
+      { id: 'gNvCI1CPQAs', label: 'גורילה', poster: 'img/poster-v-gNvC.webp' },
+      { id: 'eI9u1yzQkbc', label: 'פיל', poster: 'img/poster-v-eI9u.webp' },
+      { id: 'ON-7DZKLQVo', label: 'דב נמלים', poster: 'img/poster-v-ON7D.webp' },
     ],
     more: 'https://www.youtube.com/playlist?list=PLN0EJVTzRDL8dOkyGblwahb2ww4WrTnG0',
   },
