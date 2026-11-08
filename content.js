@@ -17,7 +17,7 @@ const SITE = {
   social: [
     { name: 'יוטיוב', url: 'https://www.youtube.com/@boazbareket', icon: 'yt' },
     { name: 'פייסבוק', url: 'https://www.facebook.com/boaz.bareket', icon: 'fb' },
-    { name: 'אינסטגרם', url: 'https://www.instagram.com/bareketboaz/', icon: 'ig' },
+    { name: 'אינסטגרם', url: 'https://www.instagram.com/boaz_b', icon: 'ig' },
     { name: 'לינקדאין', url: 'https://il.linkedin.com/in/boaz-bareket-3b690214', icon: 'in' },
   ],
   portrait: 'a6b0ce_96d56d4e6cbe4382b541389281fb3ef2~mv2.jpg',
