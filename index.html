@@ -54,24 +54,26 @@ bdi,.ltr{direction:ltr;unicode-bidi:isolate}
 .quick a{text-decoration:none;color:var(--ink-2)}
 .quick a:hover{color:var(--signal)}
 
-.staff{--sp:9px;position:relative;margin-top:22px;height:calc(var(--sp)*4 + 64px);margin-bottom:8px;
+.staff{--sp:9px;direction:ltr;position:relative;margin-top:22px;height:calc(var(--sp)*4 + 64px);margin-bottom:8px;
   overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
 .staff::-webkit-scrollbar{display:none}
 .staff ol::before{content:"";position:absolute;top:32px;left:0;right:0;height:calc(var(--sp)*4 + 1px);
   background:repeating-linear-gradient(to bottom,var(--burgundy) 0 1px,transparent 1px var(--sp));opacity:.45;pointer-events:none}
-.staff .clef{position:absolute;right:0;top:18px;width:30px;height:calc(var(--sp)*4 + 30px);color:var(--burgundy)}
-.staff ol{list-style:none;margin:0;padding:0 46px 0 0;display:flex;gap:clamp(6px,2.2vw,26px);
+.staff .clef{position:absolute;left:0;top:18px;width:30px;height:calc(var(--sp)*4 + 30px);color:var(--burgundy)}
+.staff ol{list-style:none;margin:0;padding:0 0 0 46px;display:flex;gap:clamp(6px,2.2vw,26px);
   position:relative;height:100%;width:max-content;min-width:100%}
 .staff li{position:relative;height:100%}
 .staff a{position:relative;display:flex;flex-direction:column;justify-content:flex-end;height:100%;padding:0 8px;text-decoration:none;color:var(--ink);
   font:500 15px/1 var(--text);white-space:nowrap}
-.staff a .lbl{display:block;padding-bottom:2px}
+.staff a .lbl{display:block;padding-bottom:2px;direction:rtl}
 .staff a .note{position:absolute;right:50%;transform:translateX(50%);top:calc(32px + var(--sp) * var(--pos) / 2 - 5px);
   width:14px;height:10px}
 .staff a .note i{position:absolute;inset:0;border:1.8px solid var(--nc,var(--ink));border-radius:50%;transform:rotate(-22deg);background:var(--paper)}
 .staff a .note::after{content:"";position:absolute;top:5px;left:-.5px;width:1.6px;height:26px;background:var(--nc,var(--ink));opacity:0;transition:opacity .2s}
 .staff a{min-width:48px;align-items:center}
-@media (max-width:760px){.staff{-webkit-mask-image:linear-gradient(to left,#000 85%,transparent);mask-image:linear-gradient(to left,#000 85%,transparent)}}
+/* stems: notes above the middle line point down on the left, lower notes point up on the right */
+.staff a.low .note::after{top:auto;bottom:5px;left:auto;right:-.5px}
+@media (max-width:760px){.staff{-webkit-mask-image:linear-gradient(to right,#000 85%,transparent);mask-image:linear-gradient(to right,#000 85%,transparent)}}
 .staff li:nth-child(4n+1){--nc:var(--green)} .staff li:nth-child(4n+2){--nc:var(--lilac)} .staff li:nth-child(4n+3){--nc:var(--sky)} .staff li:nth-child(4n+4){--nc:var(--burgundy)}
 .staff a:hover .note i{background:var(--nc)}
 .staff a:hover .lbl{color:var(--nc)}
@@ -643,7 +645,7 @@ function renderContact() {
 /* ---------- nav + router ---------- */
 $('#roles').textContent = SITE.roles.join(' · ');
 $('#nav').innerHTML = Object.entries(PAGES).map(([k, p]) =>
-  `<li><a href="#${k||'home'}" data-k="${k}" style="--pos:${p.pos}"><span class="note"><i></i></span><span class="lbl">${p.label}</span></a></li>`).join('');
+  `<li><a href="#${k||'home'}" data-k="${k}" class="${p.pos > 4 ? 'low' : ''}" style="--pos:${p.pos}"><span class="note"><i></i></span><span class="lbl">${p.label}</span></a></li>`).join('');
 $('#footsocial').innerHTML = SITE.social.map(s => `<a href="${s.url}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join(' · ');
 
 function route() {
