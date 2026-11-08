@@ -167,7 +167,7 @@ const SONGS = [
   {
     title: 'שיר קטן שישמח אותך',
     about: [],
-    videos: [{ id: 'QK-CpkhMPs4', label: 'שיר קטן שישמח אותך' }],
+    videos: [{ id: 'QK-CpkhMPs4', label: 'שיר קטן שישמח אותך', poster: 'img/poster-shir-katan.webp' }],
   },
   {
     title: 'מקום למחר',
