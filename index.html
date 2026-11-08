@@ -197,6 +197,11 @@ blockquote.review cite{display:block;margin-top:14px;font:500 15px var(--text);f
 .tools .st-dev{color:var(--ink-3)}
 @media (max-width:760px){.tools li{grid-template-columns:1fr}.tools .tgo{justify-content:space-between}}
 
+.phys{display:grid;grid-template-columns:1.5fr 1fr;gap:12px;align-items:start}
+.phys figure{margin:0}.phys button{all:unset;cursor:zoom-in;display:block}
+.phys img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.phys figure:last-child img{aspect-ratio:3/4}
+.phys figcaption{font-size:14px;color:var(--ink-2);padding-top:6px}
 /* press */
 .press article{display:grid;grid-template-columns:minmax(0,1fr) 200px;gap:28px;padding:30px 0;border-bottom:1px solid var(--line-soft)}
 .press article.noimg{grid-template-columns:1fr}
@@ -537,6 +542,13 @@ function renderTools() {
     <p>${esc(t.desc)}</p>
     <div class="tgo"><span class="st st-${t.status}">${st[t.status] || ''}</span><a class="btn ghost" href="${t.url}" target="_blank" rel="noopener">לפתיחת הכלי ${ICON.arrow}</a></div>
   </li>`).join('')}</ul>
+  <section>
+    <h2>${esc(TEACH_PHYSICAL.title)}</h2>
+    <div class="split">
+      <div class="prose">${TEACH_PHYSICAL.text.map(p => `<p>${esc(p)}</p>`).join('')}<p>${more(TEACH_PHYSICAL.more, 'עוד על המשחק')}</p></div>
+      <div class="phys">${TEACH_PHYSICAL.photos.map(p => `<figure><button type="button" data-src="${p.src}" data-cap="${esc(p.cap)}" aria-label="הגדלת תמונה: ${esc(p.cap)}"><img src="${p.src}" alt="${esc(p.cap)}" loading="lazy"></button><figcaption>${esc(p.cap)}</figcaption></figure>`).join('')}</div>
+    </div>
+  </section>
   <section><p class="muted">רוצים כלי מותאם לכיתה או לתלמיד? <a href="#contact">דברו איתי</a>.</p></section>`;
 }
 
@@ -627,9 +639,9 @@ document.addEventListener('click', e => {
     f.allowFullscreen = true; f.title = y.getAttribute('aria-label');
     y.replaceWith(f); return;
   }
-  const z = e.target.closest('[data-zoom]');
+  const z = e.target.closest('[data-zoom],[data-src]');
   if (z) {
-    lb.querySelector('img').src = IMG(z.dataset.zoom, 1800);
+    lb.querySelector('img').src = z.dataset.src || IMG(z.dataset.zoom, 1800);
     lb.querySelector('img').alt = z.dataset.cap || '';
     lb.querySelector('p').textContent = z.dataset.cap || '';
     lb.showModal(); return;
