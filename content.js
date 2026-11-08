@@ -133,7 +133,7 @@ const SONGS = [
   {
     title: 'סודות דוקרים', from: 'חבית חומר נפש',
     about: ['השיר מספר על הדברים המתגלים בדרך אל הטוב, במהלך חיפוש הנתיב להגשמת החלום — שלי ושל כל אחד.'],
-    videos: [{ id: 'HeVDCosZqsE', label: 'מתוך ״חבית חומר נפש״' }],
+    videos: [{ id: 'HeVDCosZqsE', label: 'מתוך ״חבית חומר נפש״', poster: 'img/poster-sodot.webp' }],
   },
   {
     title: 'בוא נראה אותך שר', from: 'חבית חומר נפש',
