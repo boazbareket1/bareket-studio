@@ -161,7 +161,7 @@ const SONGS = [
     about: [],
     videos: [
       { id: '6gX9v_jaTFs', label: 'סקיצה מהקלטות אולפן' },
-      { id: 'FLuw_2Z1h7o', label: 'צילום הופעה' },
+      { id: 'FLuw_2Z1h7o', label: 'צילום הופעה', poster: 'img/poster-hainyan.webp' },
     ],
   },
   {
