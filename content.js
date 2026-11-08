@@ -468,6 +468,7 @@ const TEACH_PHYSICAL = {
     { src: 'img/beatit-circle.webp', cap: 'מעגל קצב סביב השולחן — כל אחד מוסיף קלף ומתופף' },
     { src: 'img/beatit-drums.webp', cap: 'קוראים את התיבה ומנגנים על הבונגוס' },
     { src: 'img/beatit-cards.webp', cap: 'חפיסת קלפי הפעמה' },
+    { src: 'img/beatit-boaz-drum.webp', cap: 'בעז מוביל את מעגל הקצב על התוף' },
   ],
   more: '#post-beat-it',
 };
