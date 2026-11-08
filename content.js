@@ -465,6 +465,8 @@ const TEACH_PHYSICAL = {
   ],
   photos: [
     { src: 'img/beatit-board.webp', cap: 'קלפי Beat it על לוח השעם, ליד המקלדת' },
+    { src: 'img/beatit-circle.webp', cap: 'מעגל קצב סביב השולחן — כל אחד מוסיף קלף ומתופף' },
+    { src: 'img/beatit-drums.webp', cap: 'קוראים את התיבה ומנגנים על הבונגוס' },
     { src: 'img/beatit-cards.webp', cap: 'חפיסת קלפי הפעמה' },
   ],
   more: '#post-beat-it',
