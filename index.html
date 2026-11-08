@@ -278,6 +278,13 @@ dialog.lb .x svg{width:18px;height:18px}
 .wphoto img{width:100%;aspect-ratio:21/9;object-fit:cover;border-radius:3px}
 .wphoto figcaption{font-size:14px;color:var(--ink-3);padding-top:6px}
 @media (max-width:560px){.wphoto img{aspect-ratio:4/3}}
+.menifa .split{align-items:center}
+.mlist{list-style:none;margin:0;padding:0}
+.mlist li{padding:12px 16px;margin-bottom:8px;border-radius:3px;font:400 18px/1.45 var(--display);background:var(--lc)}
+.mlist li:nth-child(1){--lc:var(--green-soft)} .mlist li:nth-child(2){--lc:var(--lilac-soft)} .mlist li:nth-child(3){--lc:var(--sky-soft)} .mlist li:nth-child(4){--lc:#f6e3ea}
+.quick .mbtn{background:var(--green);color:#fff!important;padding:5px 12px;border-radius:20px;font-weight:600}
+.quick .mbtn:hover{background:var(--blue)}
+@media (max-width:560px){.quick{display:flex!important;margin-top:-4px}.quick a:not(.mbtn),.quick span{display:none}}
 /* colour voices */
 .programme li:nth-child(4n+1) b{color:var(--green)} .programme li:nth-child(4n+2) b{color:var(--lilac)}
 .programme li:nth-child(4n+3) b{color:var(--sky)} .programme li:nth-child(4n+4) b{color:var(--burgundy)}
@@ -338,6 +345,7 @@ footer{margin-top:60px;padding-bottom:40px}
   .vgrid{grid-template-columns:1fr}
   .programme li a{grid-template-columns:1fr}
   .quick{display:none}
+  .quick{display:flex!important}
 }
 </style>
 </head>
@@ -347,7 +355,7 @@ footer{margin-top:60px;padding-bottom:40px}
   <div class="wrap">
     <div class="top">
       <a class="brand" href="#home"><small>סטודיו מוזיקה</small><b>בעז ברקת</b><span id="roles"></span></a>
-      <div class="quick"><a href="tel:+972502003458"><bdi>050-2003458</bdi></a><span aria-hidden="true">·</span><a href="#contact">צור קשר</a></div>
+      <div class="quick"><a class="mbtn" href="https://claude.ai/artifact/QLRjAtrYZFxYgu818RtMfU" target="_blank" rel="noopener">מניפה ↗</a><a href="tel:+972502003458"><bdi>050-2003458</bdi></a><span aria-hidden="true">·</span><a href="#contact">צור קשר</a></div>
     </div>
     <nav class="staff" aria-label="ניווט ראשי">
             <svg class="clef" viewBox="0 0 30 66" aria-hidden="true"><path d="M17 62c-5 2-10-1-9-6 1-4 7-4 7 0 0 3-3 3-4 2M16 64V6c0-3 3-5 5-2 2 4-3 11-9 17-5 5-7 9-7 14 0 7 6 11 12 10 6-1 9-6 8-11-1-6-8-8-12-4-3 3-2 8 2 9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
@@ -434,6 +442,14 @@ function renderHome() {
   <div class="paths">
     ${HOME.paths.map(p => `<article><h3>${esc(p.title)}</h3><p>${esc(p.text)}</p>${more(p.to, p.cta)}</article>`).join('')}
   </div>
+  <section class="menifa">
+    <h2>${esc(MENIFA.title)}</h2>
+    <div class="split">
+      <div class="prose">${MENIFA.text.map(p => `<p>${esc(p)}</p>`).join('')}
+        <p><a class="btn" href="${MENIFA.url}" target="_blank" rel="noopener">${esc(MENIFA.cta)} ${ICON.arrow}</a></p></div>
+      <ul class="mlist">${MENIFA.items.map(i => `<li>${esc(i)}</li>`).join('')}</ul>
+    </div>
+  </section>
   <section>
     <h2>${esc(HOME.storyTitle)}</h2>
     <div class="story-grid">
@@ -592,6 +608,7 @@ function renderWorkshops(slug) {
   return `
   <h1 class="page-title">סדנאות וכלים</h1>
   <p class="lead">הסטודיו למוזיקה, מפגשי יצירה, שיעורי AI וכלים דיגיטליים שאני מפתח.</p>
+  <p><a class="btn ghost" href="${MENIFA.url}" target="_blank" rel="noopener">סדנאות ומפגשים במרחב מניפה ${ICON.arrow}</a></p>
   <figure class="wphoto"><button type="button" data-src="${WORKSHOPS_PHOTO.src}" data-cap="${esc(WORKSHOPS_PHOTO.cap)}" aria-label="הגדלת תמונה"><img src="${WORKSHOPS_PHOTO.src}" alt="${esc(WORKSHOPS_PHOTO.cap)}"></button><figcaption>${esc(WORKSHOPS_PHOTO.cap)}</figcaption></figure>
   <ul class="posts" style="margin-top:28px">${POSTS.map(p => `<li><a href="#post-${p.slug}">
     ${img(p.cover, 400, '')}
@@ -661,6 +678,7 @@ function renderContact() {
       <a class="row" href="tel:+972502003458">${ICON.phone} <bdi>${SITE.phone}</bdi></a>
       <a class="row" href="mailto:${SITE.email}">${ICON.mail} <bdi>${SITE.email}</bdi></a>
       <div class="row" style="display:flex;gap:14px;align-items:center;padding:16px 0;font:500 19px var(--text)"><span style="color:var(--cypress);width:22px;height:22px;display:inline-flex">${ICON.pin}</span> ${esc(SITE.studio)}</div>
+      <a class="btn" style="margin-top:20px;justify-self:start" href="${MENIFA.url}" target="_blank" rel="noopener">${esc(MENIFA.cta)} ${ICON.arrow}</a>
       <div class="social">${SITE.social.map(s => `<a href="${s.url}" target="_blank" rel="noopener">${ICON[s.icon]} ${esc(s.name)}</a>`).join('')}</div>
     </div>
   </div>`;
