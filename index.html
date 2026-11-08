@@ -675,6 +675,8 @@ function route() {
   route.done = true;
 }
 addEventListener('hashchange', route);
+/* opening the site always starts at home (in the preview the last page is remembered in the address, so reset it) */
+if (window.PREVIEW && location.hash && location.hash !== '#home') { try { history.replaceState(null, '', '#home'); } catch (e) {} }
 route();
 
 /* ---------- interactions ---------- */
