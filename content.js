@@ -198,7 +198,7 @@ const STAGE = {
     { id: 'KAXtWtZi7fY', title: 'ירמה', place: 'תיאטרון נוצר' },
     { id: 'SkLyi9eA12c', title: 'בובע מייסעס', place: 'תיאטרון נוצר' },
     { id: 'cy0zKEl-0aQ', title: 'בובע מייסעס', place: 'תיאטרון נוצר' },
-    { id: '4AE77y6Wmu4', title: 'ארץ בושת — השיר ״אברהם״', place: 'תיאטרון נוצר בבארבי' },
+    { id: '4AE77y6Wmu4', title: 'ארץ בושת — השיר ״אברהם״', place: 'תיאטרון נוצר בבארבי', poster: 'img/poster-eretz2.webp' },
     { id: 'WWFEeCON77k', title: 'ארץ בושת — השתחוויה', place: 'תיאטרון נוצר בבארבי' },
   ],
   arava: {
