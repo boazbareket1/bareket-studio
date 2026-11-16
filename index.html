@@ -399,6 +399,7 @@ div.prose>p:last-child,.cols-2>p:last-child{margin-bottom:0}
 @media (hover:none){.mtip{display:none}}
 @media (max-width:560px){.quick .msub{display:inline!important}}
 .book{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,.8fr);align-items:start}.book figure{margin:0;max-width:420px}@media (max-width:860px){.book{grid-template-columns:1fr}}.book figure img{width:100%;height:auto;border-radius:12px;display:block}
+.imgs2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:760px}.imgs2 button{padding:0;border:0;background:none;cursor:zoom-in}.imgs2 img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:12px;display:block}
 </style>
 </head>
 <body>
@@ -607,6 +608,11 @@ function renderStage() {
   <section>
     <h2>הפקות אחרונות</h2>
     <ul class="programme plays">${STAGE.more.map(m => `<li><a href="${m.url}" target="_blank" rel="noopener" class="${m.poster ? 'hasp' : ''}">${m.poster ? `<img src="${m.poster}" alt="${esc(m.title)}" class="pposter"${m.posterPos ? ` style="object-position:${m.posterPos}"` : ''}>` : ''}<b>${esc(m.title)}</b><span class="pdesc"><strong style="font-weight:600;color:var(--ink)">${esc(m.place)}</strong> · ${esc(m.credits)}<br>${esc(m.text)} <span style="color:var(--green);font-weight:600;white-space:nowrap">לפרטים ←</span></span></a></li>`).join('')}</ul>
+  </section>
+  <section>
+    <h2>${esc(STAGE.composing.title)}</h2>
+    <div class="imgs2">${STAGE.composing.photos.map(p => zoom(p, STAGE.composing.cap, 900)).join('')}</div>
+    <p class="muted" style="font-size:14px;margin-top:8px">${esc(STAGE.composing.cap)}</p>
   </section>
   <section>
     <h2>מתוך ההצגות</h2>
