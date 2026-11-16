@@ -781,7 +781,7 @@ function route() {
 })();
 addEventListener('hashchange', route);
 /* opening the site always starts at home (in the preview the last page is remembered in the address, so reset it) */
-if (window.PREVIEW && location.hash && location.hash !== '#home' && location.hash !== '#post-clinic') { try { history.replaceState(null, '', '#home'); } catch (e) {} }
+if (window.PREVIEW && location.hash && location.hash !== '#home' && location.hash !== '#post-clinic' && location.hash !== '#post-songwriting') { try { history.replaceState(null, '', '#home'); } catch (e) {} }
 route();
 
 /* ---------- interactions ---------- */
