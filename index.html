@@ -286,12 +286,12 @@ dialog.lb .x svg{width:18px;height:18px}
 .quick .mbtn:hover{background:var(--blue)}
 @media (max-width:560px){.quick{display:flex!important;margin-top:-4px}.quick>a,.quick>span:not(.mwrap){display:none}}
 .staffwrap{position:relative}
-.snav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:6px 0 2px;padding:4px 6px;background:var(--blue-soft);border-radius:999px;direction:ltr}
+.snav{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 10px;padding:0;direction:ltr;position:relative;z-index:2}
 .snav[hidden]{display:none}
-.snavtxt{font-size:14px;color:var(--blue-deep);font-weight:600;direction:rtl;text-align:center}
-.sarrow{flex:none;width:32px;height:32px;border-radius:50%;border:0;cursor:pointer;background:var(--blue);color:#fff;display:grid;place-items:center}
-.sarrow svg{width:16px;height:16px}
-.sarrow:disabled{background:#c9d6ea;cursor:default}
+.snavtxt{font-size:12px;color:var(--ink-3);direction:rtl;text-align:center;letter-spacing:.01em}
+.sarrow{flex:none;width:26px;height:26px;border-radius:50%;border:1px solid var(--line);cursor:pointer;background:var(--paper);color:var(--blue);display:grid;place-items:center;padding:0}
+.sarrow svg{width:13px;height:13px}
+.sarrow:disabled{opacity:.3;cursor:default}
 .sarrow.go{animation:nudge 1.4s ease-in-out 3}
 @keyframes nudge{50%{transform:translateX(4px)}}
 .sarrow.sl.go{animation-name:nudgel}@keyframes nudgel{50%{transform:translateX(-4px)}}
@@ -408,13 +408,13 @@ div.prose>p:last-child,.cols-2>p:last-child{margin-bottom:0}
       <a class="brand" href="#home"><small>סטודיו מוזיקה</small><b>בעז ברקת</b><span id="roles"></span></a>
       <div class="quick"><span class="mwrap"><a class="mbtn" href="https://claude.ai/artifact/QLRjAtrYZFxYgu818RtMfU" target="_blank" rel="noopener" aria-describedby="mtip">מניפה ↗</a><span class="mtip" id="mtip" role="tooltip">לאתר מרכז מניפה — מרחב לטיפול, יצירה והתפתחות בפרדס חנה, של בעז ויפעת</span><span class="msub">מרכז לטיפול, יצירה והתפתחות</span></span><a href="tel:+972502003458"><bdi>050-2003458</bdi></a><span aria-hidden="true">·</span><a href="#contact">צור קשר</a></div>
     </div>
-    <div class="snav" hidden><button type="button" class="sarrow sl" aria-label="לעמודים הקודמים"><svg viewBox="0 0 16 16"><path d="M10 3L5 8l5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="snavtxt">יש עוד עמודים בתפריט — גוללים הצידה</span><button type="button" class="sarrow sr" aria-label="לעוד עמודים"><svg viewBox="0 0 16 16"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
     <div class="staffwrap">
     <nav class="staff" aria-label="ניווט ראשי">
             <svg class="clef" viewBox="0 0 30 66" aria-hidden="true"><path d="M17 62c-5 2-10-1-9-6 1-4 7-4 7 0 0 3-3 3-4 2M16 64V6c0-3 3-5 5-2 2 4-3 11-9 17-5 5-7 9-7 14 0 7 6 11 12 10 6-1 9-6 8-11-1-6-8-8-12-4-3 3-2 8 2 9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
       <ol id="nav"></ol>
     </nav>
     </div>
+    <div class="snav" hidden><button type="button" class="sarrow sl" aria-label="לעמודים הקודמים"><svg viewBox="0 0 16 16"><path d="M10 3L5 8l5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="snavtxt">גוללים את החמשה לעוד עמודים</span><button type="button" class="sarrow sr" aria-label="לעוד עמודים"><svg viewBox="0 0 16 16"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
   </div>
 </header>
 
