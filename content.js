@@ -448,7 +448,7 @@ const POSTS = [
   },
   {
     slug: 'imagination', title: 'אמאג׳יניישן — מוזיקה להורים ופעוטות', date: '2024-11-10',
-    cover: 'local:img/imagination-accordion.webp',
+    cover: 'a6b0ce_f73a1d1d59e344498831b55c8da2ef1e~mv2.jpg',
     summary: 'יצירה, נגינה, אלתור ושירה להורי פעוטות — מפגשי בוקר בסלון.',
     body: [
       { img: 'local:img/imagination-accordion.webp', cap: 'אמאג׳יניישן: מנגן באקורדיון עם תינוקת', narrow: true },
