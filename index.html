@@ -398,6 +398,7 @@ div.prose>p:last-child,.cols-2>p:last-child{margin-bottom:0}
 .mwrap:hover .mtip,.mbtn:focus-visible+.mtip{opacity:1;visibility:visible;transform:none}
 @media (hover:none){.mtip{display:none}}
 @media (max-width:560px){.quick .msub{display:inline!important}}
+.book figure{margin:0;max-width:420px}.book figure img{width:100%;height:auto;border-radius:12px;display:block}
 </style>
 </head>
 <body>
@@ -699,6 +700,13 @@ function renderTools() {
     <div class="split">
       <div class="prose">${TEACH_PHYSICAL.text.map(p => `<p>${esc(p)}</p>`).join('')}<p>${more(TEACH_PHYSICAL.more, 'עוד על המשחק')}</p></div>
       <div class="phys">${TEACH_PHYSICAL.photos.map(p => `<figure><button type="button" data-src="${p.src}" data-cap="${esc(p.cap)}" aria-label="הגדלת תמונה: ${esc(p.cap)}"><img src="${p.src}" alt="${esc(p.cap)}" loading="lazy"></button><figcaption>${esc(p.cap)}</figcaption></figure>`).join('')}</div>
+    </div>
+  </section>
+  <section>
+    <h2>${esc(TEACH_BOOK.title)}</h2>
+    <div class="split book">
+      <div class="prose">${TEACH_BOOK.text.map(p => `<p>${esc(p)}</p>`).join('')}</div>
+      <figure><button type="button" data-src="${TEACH_BOOK.img.src}" data-cap="${esc(TEACH_BOOK.img.cap)}" aria-label="הגדלת תמונה: ${esc(TEACH_BOOK.img.cap)}"><img src="${TEACH_BOOK.img.src}" alt="${esc(TEACH_BOOK.img.cap)}" loading="lazy"></button><figcaption class="muted" style="font-size:14px;padding-top:6px">${esc(TEACH_BOOK.img.cap)}</figcaption></figure>
     </div>
   </section>
   <section><p class="muted">רוצים כלי מותאם לכיתה או לתלמיד? <a href="#contact">דברו איתי</a>.</p></section>`;

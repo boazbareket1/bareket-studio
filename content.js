@@ -587,6 +587,14 @@ const TEACH_PHYSICAL = {
   more: '#post-beat-it',
 };
 
+const TEACH_BOOK = {
+  title: 'פירות הקצב של מיקה',
+  text: [
+    'ספר ללימוד תבניות קצב. מיקה והפירות מזמינים את הילדים לשמוע, לומר ולתופף תבניות קצב, ולהפוך את קריאת הקצב למשחק.',
+  ],
+  img: { src: 'img/mika-book.webp', cap: 'איור מתוך הספר ״פירות הקצב של מיקה״' },
+};
+
 /* ---------- מניפה ---------- */
 const MENIFA = {
   url: 'https://claude.ai/artifact/QLRjAtrYZFxYgu818RtMfU',
