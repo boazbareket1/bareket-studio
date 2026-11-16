@@ -212,6 +212,7 @@ const PLAYLIST = {
 /* ---------- במה ---------- */
 const STAGE = {
   intro: 'יצירות מוזיקליות מתוך הצגות — טעימות מפרויקטים שכתבתי להם פסקול מקורי.',
+  premiere: { src: 'img/premiere-shlosha.webp', cap: 'על הבמה בבכורה של ההצגה ״שלושה ימים וילד״, בית מזי״א' },
   composing: { title: 'בסטודיו, בזמן הלחנה', cap: 'מנגן בסטודיו בזמן כתיבת והלחנת מוזיקה להצגה', photos: ['local:img/studio-compose1.webp', 'local:img/studio-compose2.webp'], wide: { src: 'local:img/studio-compose3.webp', cap: 'מלחין שיר להצגה' } },
   shows: [
     { id: 'BI4i-6rCSHA', title: 'ערבה', place: 'תיאטרון נוצר', poster: 'img/poster-v-BI4i.webp' },
