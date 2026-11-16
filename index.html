@@ -476,6 +476,7 @@ const fmtDate = d => new Date(d).toLocaleDateString('he-IL', { year: 'numeric', 
 const PAGES = {
   '': { label: 'בית', title: '', render: renderHome, pos: 5 },
   about: { label: 'אודות', title: 'אודות', render: renderAbout, pos: 3 },
+  clinic: { label: 'קליניקה', title: 'מפגשים בקליניקה', render: renderClinic, pos: 6 },
   songs: { label: 'שירים', title: 'שירים', render: renderSongs, pos: 1 },
   stage: { label: 'במה', title: 'במה', render: renderStage, pos: 4 },
   media: { label: 'פסקול ומדיה', title: 'פסקול ומדיה', render: renderMedia, pos: 2 },
@@ -658,21 +659,36 @@ function renderMedia() {
   </section>`;
 }
 
+function postPart(b, p) {
+  if (typeof b === 'string') return `<p>${esc(b)}</p>`;
+  if (b.cap && !b.img) return `<p class="muted" style="font-size:14px;margin-top:-6px">${esc(b.cap)}</p>`;
+  if (b.img) return `<figure style="margin:0${b.narrow ? ';max-width:340px' : ''}">${zoom(b.img, b.cap || p.title, 1300)}${b.cap ? `<figcaption class="muted" style="font-size:14px;padding-top:6px">${esc(b.cap)}</figcaption>` : ''}</figure>`;
+  if (b.h) return `<h3>${esc(b.h)}</h3>`;
+  if (b.dl) return `<dl>${b.dl.map(([t, d]) => `<dt>${esc(t)}</dt><dd>${esc(d)}</dd>`).join('')}</dl>`;
+  if (b.ul) return `<ul>${b.ul.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`;
+  if (b.gallery) return `<div class="imgs">${b.gallery.map(g => zoom(g, p.title, 700)).join('')}</div>`;
+  if (b.link) return `<p><a class="btn" href="${b.link[1]}"${b.link[1].startsWith('#') ? '' : ' target="_blank" rel="noopener"'}>${esc(b.link[0])} ${ICON.arrow}</a></p>`;
+  return '';
+}
+
+function renderClinic() {
+  const p = CLINIC;
+  return `<article class="post">
+    <h1 class="page-title">${esc(p.title)}</h1>
+    <p class="lead" style="margin-top:-.4em">${esc(p.summary)}</p>
+    <div class="body">${p.body.map(b => postPart(b, p)).join('')}</div>
+    <p style="margin-top:32px;display:flex;gap:12px;flex-wrap:wrap">
+      <a class="btn" href="https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent('שלום בעז, אשמח לתאם שיחת היכרות לגבי מפגשים בקליניקה')}" target="_blank" rel="noopener">${ICON.wa} לתיאום שיחת היכרות</a>
+      <a class="btn ghost" href="mailto:${SITE.email}">${ICON.mail} במייל</a>
+    </p>
+  </article>`;
+}
+
 function renderWorkshops(slug) {
   if (slug) {
     const p = POSTS.find(x => x.slug === slug);
     if (!p) return renderWorkshops();
-    const part = b => {
-      if (typeof b === 'string') return `<p>${esc(b)}</p>`;
-      if (b.cap && !b.img) return `<p class="muted" style="font-size:14px;margin-top:-6px">${esc(b.cap)}</p>`;
-      if (b.img) return `<figure style="margin:0${b.narrow ? ';max-width:340px' : ''}">${zoom(b.img, b.cap || p.title, 1300)}${b.cap ? `<figcaption class="muted" style="font-size:14px;padding-top:6px">${esc(b.cap)}</figcaption>` : ''}</figure>`;
-      if (b.h) return `<h3>${esc(b.h)}</h3>`;
-      if (b.dl) return `<dl>${b.dl.map(([t, d]) => `<dt>${esc(t)}</dt><dd>${esc(d)}</dd>`).join('')}</dl>`;
-      if (b.ul) return `<ul>${b.ul.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`;
-      if (b.gallery) return `<div class="imgs">${b.gallery.map(g => zoom(g, p.title, 700)).join('')}</div>`;
-      if (b.link) return `<p><a class="btn" href="${b.link[1]}"${b.link[1].startsWith('#') ? '' : ' target="_blank" rel="noopener"'}>${esc(b.link[0])} ${ICON.arrow}</a></p>`;
-      return '';
-    };
+    const part = b => postPart(b, p);
     return `<article class="post">
       <a class="back" href="#workshops">${ICON.arrow} כל הסדנאות והכלים</a>
       <h1 class="page-title">${esc(p.title)}</h1>
@@ -779,6 +795,7 @@ $('#footsocial').innerHTML = SITE.social.map(s => `<a href="${s.url}" target="_b
 
 function route() {
   let hsh = decodeURIComponent(location.hash.replace(/^#\/?/, '')), key = hsh, sub = '';
+  if (hsh === 'post-clinic') { hsh = key = 'clinic'; try { history.replaceState(null, '', '#clinic'); } catch (e) {} }
   if (hsh.startsWith('post-')) { key = 'workshops'; sub = hsh.slice(5); }
   else if (hsh.startsWith('workshops/')) { key = 'workshops'; sub = hsh.slice(10); }
   if (key === 'home') key = '';
@@ -815,7 +832,7 @@ function route() {
 })();
 addEventListener('hashchange', route);
 /* opening the site always starts at home (in the preview the last page is remembered in the address, so reset it) */
-if (window.PREVIEW && location.hash && location.hash !== '#home' && location.hash !== '#post-clinic' && location.hash !== '#post-songwriting' && location.hash !== '#post-salon') { try { history.replaceState(null, '', '#home'); } catch (e) {} }
+if (window.PREVIEW && location.hash && location.hash !== '#home' && location.hash !== '#post-clinic' && location.hash !== '#clinic' && location.hash !== '#post-songwriting' && location.hash !== '#post-salon') { try { history.replaceState(null, '', '#home'); } catch (e) {} }
 route();
 
 /* ---------- interactions ---------- */
