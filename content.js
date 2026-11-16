@@ -191,7 +191,7 @@ const SONGS = [
   {
     title: 'ריצת לילה',
     about: [],
-    videos: [{ id: 'G4iJtSGivnc', label: 'ריצת לילה' }],
+    videos: [{ id: 'G4iJtSGivnc', label: 'ריצת לילה', poster: 'img/poster-night-run.webp' }],
   },
 ];
 
