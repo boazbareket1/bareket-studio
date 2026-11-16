@@ -452,7 +452,7 @@ const ICON = {
 };
 const img = (id, w = 1200, alt = '', cls = '') =>
   `<img src="${IMG(id, w)}" alt="${esc(alt)}" loading="lazy" decoding="async"${cls ? ` class="${cls}"` : ''} onerror="phImg(this)">`;
-function phImg(el) { const d = document.createElement('div'); d.className = 'ph'; d.textContent = el.alt ? 'תמונה: ' + el.alt : 'תמונה'; el.replaceWith(d); }
+function phImg(el) { const box = el.closest('[data-zoom],[data-src]') || el; const fig = box.parentElement && box.parentElement.tagName === 'FIGURE' && box.parentElement.children.length <= 2 ? box.parentElement : box; const par = fig.parentElement; fig.remove(); if (par && !par.children.length) { const s = par.closest('section'); if (s) s.remove(); else par.remove(); } }
 const zoom = (id, alt = '', w = 900) =>
   `<button type="button" data-zoom="${id}" data-cap="${esc(alt)}" aria-label="הגדלת תמונה${alt ? ': ' + esc(alt) : ''}">${img(id, w, alt)}</button>`;
 const vid = (v, title) => `<figure class="vid">
