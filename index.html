@@ -644,7 +644,7 @@ function renderWorkshops(slug) {
       if (b.dl) return `<dl>${b.dl.map(([t, d]) => `<dt>${esc(t)}</dt><dd>${esc(d)}</dd>`).join('')}</dl>`;
       if (b.ul) return `<ul>${b.ul.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`;
       if (b.gallery) return `<div class="imgs">${b.gallery.map(g => zoom(g, p.title, 700)).join('')}</div>`;
-      if (b.link) return `<p><a class="btn" href="${b.link[1]}" target="_blank" rel="noopener">${esc(b.link[0])} ${ICON.arrow}</a></p>`;
+      if (b.link) return `<p><a class="btn" href="${b.link[1]}"${b.link[1].startsWith('#') ? '' : ' target="_blank" rel="noopener"'}>${esc(b.link[0])} ${ICON.arrow}</a></p>`;
       return '';
     };
     return `<article class="post">
@@ -781,7 +781,7 @@ function route() {
 })();
 addEventListener('hashchange', route);
 /* opening the site always starts at home (in the preview the last page is remembered in the address, so reset it) */
-if (window.PREVIEW && location.hash && location.hash !== '#home') { try { history.replaceState(null, '', '#home'); } catch (e) {} }
+if (window.PREVIEW && location.hash && location.hash !== '#home' && location.hash !== '#post-clinic') { try { history.replaceState(null, '', '#home'); } catch (e) {} }
 route();
 
 /* ---------- interactions ---------- */
