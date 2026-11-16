@@ -380,6 +380,16 @@ footer{margin-top:60px;padding-bottom:40px}
 .player li.on button .n::before{content:'▶';font-size:10px}
 .player li.on button .n span{display:none}
 @media (max-width:640px){.player{grid-template-columns:1fr}.player .pcover{max-width:220px;margin:0 auto}}
+
+/* soft tinted panels for long text */
+:root{--tint-sage:#eaf3e6;--tint-sage-line:#d3e6cc;--tint-sky:#e6f1f6;--tint-lilac:#f0eaf7}
+div.prose,p.prose:not([style]),.cols-2,.post .body,.song .lyrics{background:var(--tint-sage);border:1px solid var(--tint-sage-line);border-radius:16px;padding:clamp(18px,3vw,30px) clamp(18px,3.4vw,36px)}
+div.prose>p:last-child,.cols-2>p:last-child{margin-bottom:0}
+.cols-2{background:var(--tint-sky);border-color:#cfe3ec}
+.song .lyrics{background:var(--tint-lilac);border-color:#e0d5ee}
+.menifa div.prose{background:#fff9ef;border-color:#efe3cc}
+.post .body h3{margin-top:1.1em}
+.post .body>h3:first-child{margin-top:0}
 </style>
 </head>
 <body>
