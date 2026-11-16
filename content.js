@@ -20,7 +20,7 @@ const SITE = {
     { name: 'אינסטגרם', url: 'https://www.instagram.com/boaz_bareket/', icon: 'ig' },
     { name: 'לינקדאין', url: 'https://il.linkedin.com/in/boaz-bareket-3b690214', icon: 'in' },
   ],
-  portrait: 'a6b0ce_96d56d4e6cbe4382b541389281fb3ef2~mv2.jpg',
+  portrait: 'local:img/portrait-studio.webp',
 };
 
 /* ---------- בית ---------- */
