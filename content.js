@@ -183,7 +183,31 @@ const SONGS = [
       { id: 'LJ0dByjjoko', label: 'בהופעה, לילה לבן', poster: 'img/poster-rak2.webp' },
     ],
   },
+  {
+    title: 'חלומות ירוקים', credit: 'מילים: דלית מילשטיין ובעז ברקת · לחן: בעז ברקת',
+    about: [],
+    videos: [{ id: 'GXoP03BCa2A', label: 'חלומות ירוקים' }],
+  },
+  {
+    title: 'ריצת לילה',
+    about: [],
+    videos: [{ id: 'G4iJtSGivnc', label: 'ריצת לילה' }],
+  },
 ];
+
+/* ---------- נגן: מוזיקה מתוך פרויקטים ---------- */
+const PLAYLIST = {
+  title: 'מוזיקה מתוך פרויקטים',
+  sub: 'קטעי מוזיקה מפרויקטים שונים — פסקול לתיאטרון ולמדיה',
+  cover: 'a6b0ce_6d26621fd7914f71a6ef67b58282581e~mv2_d_2547_2552_s_4_2.jpg',
+  tracks: [
+    { title: 'השקרן — לילה (מקוצר)', src: 'https://music.wixstatic.com/preview/a6b0ce_ad2d9c852de4435d9f546a25a13b2480-128.mp3', dur: '2:51' },
+    { title: 'השקרן — 3 כלבים (מקוצר)', src: 'https://music.wixstatic.com/preview/a6b0ce_42c3110506244190a7d1e4af2475e779-128.mp3', dur: '1:38' },
+    { title: 'Climanjaro samet', src: 'https://music.wixstatic.com/preview/a6b0ce_882d30a9b1804808b1ae26c4ae5975be-128.mp3', dur: '1:13' },
+    { title: 'השקרן — נושא 1 (מקוצר)', src: 'https://music.wixstatic.com/preview/a6b0ce_c75e622355bf4063b52dca5ae2998b99-128.mp3', dur: '0:56' },
+    { title: 'Hard Time Orchestra', src: 'https://music.wixstatic.com/preview/a6b0ce_3056b797a58c49f985a8f36a8ce3f6a3-128.mp3', dur: '1:20' },
+  ],
+};
 
 /* ---------- במה ---------- */
 const STAGE = {
