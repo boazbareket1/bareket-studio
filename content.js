@@ -186,7 +186,7 @@ const SONGS = [
   {
     title: 'חלומות ירוקים', credit: 'מילים: דלית מילשטיין ובעז ברקת · לחן: בעז ברקת',
     about: [],
-    videos: [{ id: 'GXoP03BCa2A', label: 'חלומות ירוקים' }],
+    videos: [{ id: 'GXoP03BCa2A', label: 'חלומות ירוקים', poster: 'img/poster-green-dreams.webp' }],
   },
   {
     title: 'ריצת לילה',
