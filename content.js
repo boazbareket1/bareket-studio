@@ -478,6 +478,7 @@ const POSTS = [
       { gallery: ['local:img/studio-singing1.webp', 'local:img/studio-singing2.webp'] },
       { cap: 'מפגשי שירה בסטודיו (הדמיה — פני התלמיד הוחלפו לשמירה על פרטיותו)' },
       { img: 'local:img/studio-singing3.webp', cap: 'אני ותלמיד שרים בסטודיו' },
+      { img: 'local:img/studio-singing4.webp', cap: 'שר ומנגן בפסנתר', narrow: true },
       { h: 'מעגלי שירה ונגינה' },
       'מדי פעם אני מארח בסלון מעגלי שירה ונגינה, משיר לשיר. באים עם כלי או עם שיר אהוב.',
       { link: ['למעגלי השירה בסלון', '#post-salon'] },
