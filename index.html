@@ -402,6 +402,7 @@ div.prose>p:last-child,.cols-2>p:last-child{margin-bottom:0}
 .imgs2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:760px}.imgs2 button{padding:0;border:0;background:none;cursor:zoom-in}.imgs2 .wide{grid-column:1/-1;margin:0}.imgs2 .wide img{aspect-ratio:auto}.imgs2 img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:12px;display:block}
 .hero figure{max-width:440px;justify-self:center}@media (max-width:860px){.hero figure img{aspect-ratio:1/1}}
 .premiere{margin:22px 0 0;display:flex;gap:14px;align-items:flex-end}.premiere button{padding:0;border:0;background:none;cursor:zoom-in}.premiere img{width:170px;height:auto;border-radius:12px;display:block}.premiere figcaption{font-size:14px;max-width:16em}
+.clist{padding-inline-start:1.2em}.clist li{margin:.5em 0}.ctags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.ctags span{background:var(--tint-sky,#e6f1f6);border:1px solid #cfe3ec;color:var(--blue-deep,#1d4a8f);border-radius:999px;padding:4px 14px;font-size:15px;font-weight:600}
 </style>
 </head>
 <body>
@@ -477,6 +478,7 @@ const PAGES = {
   '': { label: 'בית', title: '', render: renderHome, pos: 5 },
   about: { label: 'אודות', title: 'אודות', render: renderAbout, pos: 3 },
   clinic: { label: 'קליניקה', title: 'מפגשים בקליניקה', render: renderClinic, pos: 6 },
+  consult: { label: 'ייעוץ', title: 'ייעוץ בפיתוח כלים', render: renderConsult, pos: 2 },
   songs: { label: 'שירים', title: 'שירים', render: renderSongs, pos: 1 },
   stage: { label: 'במה', title: 'במה', render: renderStage, pos: 4 },
   media: { label: 'פסקול ומדיה', title: 'פסקול ומדיה', render: renderMedia, pos: 2 },
@@ -671,6 +673,22 @@ function postPart(b, p) {
   return '';
 }
 
+function renderConsult() {
+  const p = CONSULT;
+  return `<article class="post consult">
+    <h1 class="page-title">${esc(p.title)}</h1>
+    <p class="lead" style="margin-top:-.4em">${esc(p.lead)}</p>
+    <div class="body">
+      ${p.intro.map(t => `<p>${esc(t)}</p>`).join('')}
+      <h3>${esc(p.listTitle)}</h3>
+      <ul class="clist">${p.list.map(([b, t]) => `<li><strong>${esc(b)}:</strong> ${esc(t)}</li>`).join('')}</ul>
+      <p>${esc(p.experience)}</p>
+    </div>
+    <p class="ctags">${p.tags.map(t => `<span>${esc(t)}</span>`).join('')}</p>
+    <p style="margin-top:22px"><a class="btn" href="https://wa.me/972502003458?text=${encodeURIComponent(p.waText)}" target="_blank" rel="noopener">${ICON.wa} ${esc(p.cta)}</a></p>
+  </article>`;
+}
+
 function renderClinic() {
   const p = CLINIC;
   return `<article class="post">
@@ -832,7 +850,7 @@ function route() {
 })();
 addEventListener('hashchange', route);
 /* opening the site always starts at home (in the preview the last page is remembered in the address, so reset it) */
-if (window.PREVIEW && location.hash && location.hash !== '#home' && location.hash !== '#post-clinic' && location.hash !== '#clinic' && location.hash !== '#post-songwriting' && location.hash !== '#post-salon') { try { history.replaceState(null, '', '#home'); } catch (e) {} }
+if (window.PREVIEW && location.hash && location.hash !== '#home' && location.hash !== '#post-clinic' && location.hash !== '#clinic' && location.hash !== '#consult' && location.hash !== '#post-songwriting' && location.hash !== '#post-salon') { try { history.replaceState(null, '', '#home'); } catch (e) {} }
 route();
 
 /* ---------- interactions ---------- */
