@@ -403,6 +403,7 @@ div.prose>p:last-child,.cols-2>p:last-child{margin-bottom:0}
 .hero figure{max-width:440px;justify-self:center}@media (max-width:860px){.hero figure img{aspect-ratio:1/1}}
 .premiere{margin:22px 0 0;display:flex;gap:14px;align-items:flex-end}.premiere button{padding:0;border:0;background:none;cursor:zoom-in}.premiere img{width:170px;height:auto;border-radius:12px;display:block}.premiere figcaption{font-size:14px;max-width:16em}
 .clist{padding-inline-start:1.2em}.clist li{margin:.5em 0}.ctags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.ctags span{background:var(--tint-sky,#e6f1f6);border:1px solid #cfe3ec;color:var(--blue-deep,#1d4a8f);border-radius:999px;padding:4px 14px;font-size:15px;font-weight:600}
+.tgo{flex-wrap:wrap;gap:8px}.tgo .btn{white-space:nowrap;padding-inline:14px}
 </style>
 </head>
 <body>
@@ -736,7 +737,7 @@ function renderTools() {
   <ul class="tools">${TEACH_TOOLS.filter(t => t.show).map(t => `<li>
     <div class="tname"><b>${esc(t.he)}</b><bdi class="en">${esc(t.name)}</bdi></div>
     <p>${esc(t.desc)}</p>
-    <div class="tgo"><span class="st st-${t.status}">${st[t.status] || ''}</span><a class="btn ghost" href="${t.url}" target="_blank" rel="noopener">לפתיחת הכלי ${ICON.arrow}</a></div>
+    <div class="tgo"><span class="st st-${t.status}">${st[t.status] || ''}</span>${t.guide ? `<a class="btn ghost" href="${t.guide}" target="_blank" rel="noopener">הוראות המשחק</a>` : ''}<a class="btn ghost" href="${t.url}" target="_blank" rel="noopener">לפתיחת הכלי ${ICON.arrow}</a></div>
   </li>`).join('')}</ul>
   <section>
     <h2>${esc(TEACH_PHYSICAL.title)}</h2>

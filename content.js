@@ -469,6 +469,7 @@ const POSTS = [
       'מתחילים בבסיס: רבע, שתק רבע ושתי שמיניות, בתיבות של ארבעה רבעים. יוצרים יחד מעגל קצב של תיפוף ואלתור על בסיס התבניות שמחכות בקלפי התיבה. במשחק שני סוגי קלפים: קלף תיבה וקלף פעמה.',
       { img: 'a6b0ce_0facf55457854ab9b865895b08e4eb56~mv2.jpg' },
       { link: ['להוראות המשחק', 'https://did.li/Mu0lC'] },
+      { link: ['להוראות המשחק באתר Beat It Notes', 'https://boazbareket1.github.io/beat-it-notes/instructions.html'] },
     ],
   },
   {
@@ -596,7 +597,7 @@ const TEACH_TOOLS = [
   { show: true, name: 'FrutyBeat', he: 'משחק קצב עם פירות', status: 'live',
     desc: 'מרכיבים תיבות מקצב מקלפי פירות ושומעים אותן מתנגנות. מתאים גם לילדים צעירים.', url: 'https://boazbareket1.github.io/Fruty-Beat-It/' },
   { show: true, name: 'Beat It Notes', he: 'קלפי מקצב בתווים', status: 'dev',
-    desc: 'אזור תרגול שבו רואים ושומעים מקצבים, ואזור משחק שבו מאזינים, מזהים ובונים תיבה זהה מקלפים.', url: 'https://boazbareket1.github.io/beat-it-notes/' },
+    desc: 'אזור תרגול שבו רואים ושומעים מקצבים, ואזור משחק שבו מאזינים, מזהים ובונים תיבה זהה מקלפים.', url: 'https://boazbareket1.github.io/beat-it-notes/', guide: 'https://boazbareket1.github.io/beat-it-notes/instructions.html' },
   { show: true, name: 'Loop Lab', he: 'מחולל לופים הרמוניים', status: 'dev',
     desc: 'לופים הרמוניים לאלתור, עם המלצות על סולמות שכדאי לנסות מעל כל אקורד.', url: 'https://boazbareket1.github.io/loop-lab/' },
   { show: true, name: 'Tanpura Stage', he: 'ליווי חי לאלתור', status: 'dev',
