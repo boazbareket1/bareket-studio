@@ -594,8 +594,8 @@ const TEACH_INTRO = 'כלים דיגיטליים שפיתחתי לתרגול ו�
 const TEACH_TOOLS = [
   { show: true, name: 'Fill Drill', he: 'מאמן מעברים בתופים', status: 'live',
     desc: 'בונים מעבר על גריד צבעוני, בוחרים טמפו ומתרגלים עם מטרונום.', url: 'https://boazbareket1.github.io/fill-drill/' },
-  { show: true, name: 'FrutyBeat', he: 'משחק קצב עם פירות', status: 'live',
-    desc: 'מרכיבים תיבות מקצב מקלפי פירות ושומעים אותן מתנגנות. מתאים גם לילדים צעירים.', url: 'https://boazbareket1.github.io/Fruty-Beat-It/' },
+  { show: true, name: 'Fruity Beat', he: 'משחק קצב עם פירות', status: 'live',
+    desc: 'מרכיבים תיבות מקצב מקלפי פירות ושומעים אותן מתנגנות. מתאים גם לילדים צעירים.', url: 'https://boazbareket1.github.io/fruity-beat/' },
   { show: true, name: 'Beat It Notes', he: 'קלפי מקצב בתווים', status: 'dev',
     desc: 'אזור תרגול שבו רואים ושומעים מקצבים, ואזור משחק שבו מאזינים, מזהים ובונים תיבה זהה מקלפים.', url: 'https://boazbareket1.github.io/beat-it-notes/', guide: 'https://boazbareket1.github.io/beat-it-notes/instructions.html' },
   { show: true, name: 'Loop Lab', he: 'מחולל לופים הרמוניים', status: 'dev',
